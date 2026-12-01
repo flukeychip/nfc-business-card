@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alexander Arens — NFC Business Card</title>
-  <meta name="description" content="Alexander Arens — electrical engineering student at Purdue. You tapped my PCB business card. Here's my LinkedIn and project portfolio." />
+  <title>Alexander Arens | NFC Business Card</title>
+  <meta name="description" content="Alexander Arens, electrical engineering student at Purdue. You tapped my PCB business card. Here's my LinkedIn and project portfolio." />
   <meta name="theme-color" content="#232D3A" />
 
   <!-- Recruiters land here from a phone tap, on saturated career-fair cell service.
@@ -30,14 +30,14 @@
 
   <style>
     :root {
-      /* Board canvas colour (sampled from the board artwork) — painted behind it, so
+      /* Board canvas colour (sampled from the board artwork), painted behind it, so
          if board.svg ever fails to load the page is still a readable dark card. */
       --bg-color: #232D3A;
       --page-muted: rgba(255, 255, 255, 0.55);   /* text outside the card */
       /* The card is now glass over the board, so its text is light, not dark. */
       --text-main: #FFFFFF;
       --text-muted: rgba(255, 255, 255, 0.74);
-      --accent: #0F4C81;                 /* button fills — white text on this is 8.9:1 */
+      --accent: #0F4C81;                 /* button fills, white text on this is 8.9:1 */
       --accent-light: #6BB2F5;           /* accent TEXT on the dark card */
       --card-bg: rgba(16, 22, 31, 0.80);
       --border: rgba(255, 255, 255, 0.16);
@@ -160,7 +160,7 @@
       margin-bottom: 1rem;
     }
 
-    /* Small pulsing dot — a quiet nod to the fact that a radio link just happened. */
+    /* Small pulsing dot, a quiet nod to the fact that a radio link just happened. */
     .eyebrow::before {
       content: '';
       width: 7px;
@@ -221,7 +221,7 @@
       align-items: center;
       justify-content: center;
       gap: 0.6rem;
-      /* Generous height — this is tapped with a thumb, one-handed, standing up. */
+      /* Generous height: this is tapped with a thumb, one-handed, standing up. */
       min-height: 54px;
       padding: 0.9rem 1.5rem;
       border-radius: 50px;
@@ -421,15 +421,15 @@
            for the Chips and AI showcase) stay frozen - people are still
            holding those cards and the wording must not change under them.
            This is the one that gets edited from here on. -->
-      <span class="if-card">If you're reading this, I handed you my business card
-      &mdash; and <span class="worked">it worked</span>.</span><span
-      class="if-web">Thanks for going through my GitHub &mdash; glad something in there
+      <span class="if-card">If you're reading this, I handed you my business card,
+      and <span class="worked">it worked</span>.</span><span
+      class="if-web">Thanks for going through my GitHub, glad something in there
       <span class="worked">brought you here</span>.</span>
     </h1>
 
     <p>
       <span class="if-card">That card is</span><span class="if-web">My business card is</span>
-      a <strong>PCB I designed myself</strong> &mdash; custom-routed NFC
+      a <strong>PCB I designed myself</strong>: custom-routed NFC
       antenna and transponder, no battery.<span class="if-nfc"> It borrows power from your
       phone's radio field to serve you this page.</span><span class="if-web"> It has no power
       source at all. It runs on the field from whichever phone taps it.</span>
