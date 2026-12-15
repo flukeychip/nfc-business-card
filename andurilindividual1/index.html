@@ -420,7 +420,7 @@
     <div class="eyebrow"><span class="if-nfc">Tap successful</span><span class="if-qr">Scan successful</span></div>
 
     <h1>
-      <!-- ANDURIL HANDOUT: one card, one person. Forked from ../hi/ so the
+      <!-- ANDURILINDIVIDUAL1: one card, one person. Forked from ../hi/ so the
            mechanics stay identical; only the counter path, the robots meta and
            the copy below differ.
 
@@ -531,8 +531,8 @@
         var q = new URLSearchParams(location.search).get('s');
         var src = q === 'nfc' ? 'nfc' : q === 'web' ? 'web' : 'qr';
         new Image().src = 'https://' + COUNTER_CODE + '.goatcounter.com/count'
-          + '?p=/card/anduril/' + src
-          + '&t=' + encodeURIComponent('Anduril card via ' + src)
+          + '?p=/card/andurilindividual1/' + src
+          + '&t=' + encodeURIComponent('andurilindividual1 card via ' + src)
           + '&r=' + encodeURIComponent(document.referrer || '');
       } catch (e) {}
     });
