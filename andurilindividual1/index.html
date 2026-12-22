@@ -7,8 +7,8 @@
   <meta name="description" content="Alexander Arens, electrical engineering student at Purdue. You tapped my PCB business card. Here's my LinkedIn and project portfolio." />
   <meta name="theme-color" content="#232D3A" />
   <!-- One person is meant to see this page. Keep it out of search: the URL
-       carries a company name and the copy is written for a named individual,
-       and neither belongs in results for that company or for me. -->
+       carries a company name and is written for a named individual, and
+       neither belongs in results for that company or for me. -->
   <meta name="robots" content="noindex, nofollow" />
 
   <!-- Recruiters land here from a phone tap, on saturated career-fair cell service.
@@ -420,25 +420,21 @@
     <div class="eyebrow"><span class="if-nfc">Tap successful</span><span class="if-qr">Scan successful</span></div>
 
     <h1>
-      <!-- ANDURILINDIVIDUAL1: one card, one person. Forked from ../hi/ so the
-           mechanics stay identical; only the counter path, the robots meta and
-           the copy below differ.
+      <!-- ANDURILINDIVIDUAL1: one card, one person. The copy is identical
+           to ../hi/ on purpose. Who tapped is carried by the URL on the chip
+           and its own counter row, /card/andurilindividual1/, not by the
+           wording, so the person reading it just gets an ordinary card page.
 
-           >>> andurilindividual1 is a placeholder, not a person. This is a
-           test that a per-person card, its own page and its own counter row
-           work end to end. Swap it for the real name before the card goes
-           to anybody.
+           Keep it in step with ../hi/ when that changes, apart from the
+           counter path, the robots meta and the class year below.
 
-           The headline is unconditional here rather than split across
-           if-card and if-web, because a page written for one person says the
-           same thing however they arrived at it.
-
-           Unlike the event pages this is not frozen, because nobody is holding
-           the card yet. Once it is handed over the same rule applies: the
-           wording must not change under the person reading it. -->
-      If you're reading this, then building a card that points one specific
-      person at their own page <span class="worked">works</span>. This one is
-      for andurilindividual1.
+           Not frozen yet, because nobody is holding the card. Once it is
+           handed over the event pages' rule applies: the wording must not
+           change under the person reading it. -->
+      <span class="if-card">If you're reading this, I handed you my business card,
+      and <span class="worked">it worked</span>.</span><span
+      class="if-web">Thanks for going through my GitHub, glad something in there
+      <span class="worked">brought you here</span>.</span>
     </h1>
 
     <p>
@@ -454,7 +450,7 @@
     </p>
 
     <p>
-      I'm <strong>Alexander Arens</strong>, a senior at Purdue studying electrical
+      I'm <strong>Alexander Arens</strong>, a junior at Purdue studying electrical
       engineering. I build hardware: robotics, embedded systems, power electronics, and
       computer vision. If that's the kind of
       thing your team does, I'd like to talk.
